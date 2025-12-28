@@ -1,0 +1,39 @@
+h1 {
+	background: gray;
+	padding: 20px;
+	font-family: Serif;
+}
+
+.news-items {
+  margin: 10px 0;
+}
+
+#news_item_2 {
+  background-color: green;
+}
+
+#news_item_2 a{
+  color: white;
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+#news_item_3 a{
+	color: blue;
+}
+
+#main_news_list .news-items {
+  border: 1px solid gray;
+  padding: 5px;
+}
+
+.highlight {
+  color: red;
+}
+
+
+.news-items .highlight{
+  color: red;
+  background: yellow;
+  font-size: 1.5em;
+}
